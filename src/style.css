@@ -1,0 +1,27 @@
+/* Colores que podemos cambiar desde un solo lugar */
+:root {
+    --azul: #10243a;
+    --naranja: #ffb347;
+    --fondo: #f4f6f8;
+}
+
+/* Estilo general de la página */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--fondo);
+    color: var(--azul);
+}
+
+/* Encabezado y portada */
+header,
+#inicio {
+    padding: 24px;
+    background: var(--azul);
+    color: white;
+}
+
+header a,
+#inicio a {
+    color: var(--naranja);
+}
